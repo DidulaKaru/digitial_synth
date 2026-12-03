@@ -1,0 +1,6 @@
+{
+  "verilog.linting.linter": "iverilog",
+  "verilog.linting.iverilog.arguments": "-Wall -g2005",
+  "verilog.linting.iverilog.includePath": ["rtl"],
+  "files.associations": { "*.xdc": "tcl" }
+}
